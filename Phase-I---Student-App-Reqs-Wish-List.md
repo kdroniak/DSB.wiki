@@ -14,5 +14,7 @@
 
 4. "Program" tab at top of page to display all events/forms by level 
 
-5. Other? 
+5. On student page/view: have a “form” they could click and be brought to that specific form on OrgSync
+
+6. Be able to click on the event within each level and be able to RSVP (show dates/links to OrgSync)
 
