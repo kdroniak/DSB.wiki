@@ -1,5 +1,5 @@
-From our meeting, I have the following wish list items: 
-PRIORITY:
+For more discussion on capabilities:
+
 1. Search by student name, event or form name from home page (not from events or forms pages) 
 - Events page: search by name of event instead of date  (The graph is fine to have, but not necessary if we need more space on page
 2. Waive/submit event ability
